@@ -1,0 +1,4 @@
+    The Enhanced Audio Receiving System(EARS) is a device intended to provide the deaf with real time information about environmental sounds. Hearing impairments can significantly reduce environmental awareness, especially where it relates to events that occur out of one's line of sight. EARS addresses this issue by projecting the direction to the source of a particular sound from the user as haptic feedback from one of ten devices situated around the head.
+
+
+    EARS  is split into two distinct subsystems, LOBES(Locating Origin Band of Environmental Sound and DRUM(Data Relay Using Motion), which handle the input and output respectively.The EARS' LOBES subsystem consists of three microphones, arrayed in a unit right triangle, where the y axis runs ear to ear. The time difference of arrival of the sound at each of the LOBES sensors is used to calculate it's angle of arrival.     
