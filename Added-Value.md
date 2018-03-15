@@ -1,0 +1,5 @@
+Beyond the basic C and Arduino libraries, which were used to collect basic data and control I/O flow,most of the actual mechanisms of this project are my own work. I based the algorithm for the basic time of arrival to angle on concepts from the links below, especially those related to triangulation and multilateration, but the differences in available information required a different enough approach that I mostly derived it from trigonometry. The hardware interaction is handled using the basic arduino interrupt and pin I/O functions, directly without any additional libraries or control chips. Overall, the value I added to this system is mostly confined to algorithm design and the physical hardware configuration.  
+
+https://en.wikipedia.org/wiki/Multilateration
+https://en.wikipedia.org/wiki/Triangulation
+https://en.wikipedia.org/wiki/Interaural_time_difference
